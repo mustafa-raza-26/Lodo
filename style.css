@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h1{
+    padding: 20px;
+    margin-bottom: 40px;
+    color: #ffffff;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    background-color: #3d4d5d;
+}
+
+.dice{
+    align-items: center;
+    justify-content: center;
+}
+.dice>button{
+    padding: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    border: 1px solid #d1d1d1;
+    border-radius: 50px;
+    font-size: 18px;
+    font-style: oblique;
+    cursor: pointer;
+    background-color: #d1d1d1;
+}
+.dice>button:hover{
+    background-color: #3d4d5d;
+    border: 2px solid #3d4d5d;
+    color: #ffffff;
+    font-style: italic;
+    font-size: 20px;
+    font-weight: 300;
+    transition: 1s;
+}
